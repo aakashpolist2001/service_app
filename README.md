@@ -13,7 +13,7 @@ A custom [Frappe](https://frappeframework.com) v15 / [ERPNext](https://erpnext.c
 ```bash
 cd $PATH_TO_YOUR_BENCH
 
-bench get-app $URL_OF_THIS_REPO --branch develop
+bench get-app https://github.com/aakashpolist2001/service_app.git --branch develop
 bench --site <your-site> install-app service_app
 bench --site <your-site> migrate
 bench --site <your-site> enable-scheduler
