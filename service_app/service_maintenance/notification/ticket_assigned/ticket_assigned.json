@@ -1,0 +1,30 @@
+{
+ "attach_print": 0,
+ "channel": "System Notification",
+ "condition": "doc.status == 'Assigned'",
+ "creation": "2026-07-12 20:00:00.000000",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Service Ticket",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "Service Ticket {{ doc.name }} has been assigned to you.",
+ "message_type": "Markdown",
+ "modified": "2026-07-12 20:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Service Maintenance",
+ "name": "Ticket Assigned",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_document_field": "assigned_technician"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "Service Ticket {{ doc.name }} has been assigned to you.",
+ "value_changed": "status"
+}
