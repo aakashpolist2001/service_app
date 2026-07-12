@@ -1,0 +1,55 @@
+[
+ {
+  "cards": [
+   {
+    "card": "Open Tickets",
+    "parent": "Technician Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Tickets Assigned Today",
+    "parent": "Technician Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "SLA Breached Tickets",
+    "parent": "Technician Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   },
+   {
+    "card": "Closed Tickets This Month",
+    "parent": "Technician Dashboard",
+    "parentfield": "cards",
+    "parenttype": "Dashboard"
+   }
+  ],
+  "chart_options": null,
+  "charts": [
+   {
+    "chart": "Tickets by Status",
+    "parent": "Technician Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   },
+   {
+    "chart": "Closed Tickets This Month",
+    "parent": "Technician Dashboard",
+    "parentfield": "charts",
+    "parenttype": "Dashboard",
+    "width": "Half"
+   }
+  ],
+  "dashboard_name": "Technician Dashboard",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "is_default": 0,
+  "is_standard": 0,
+  "modified": "2026-07-12 17:00:00.000000",
+  "module": null,
+  "name": "Technician Dashboard"
+ }
+]

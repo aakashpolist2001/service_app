@@ -21,6 +21,35 @@ app_license = "mit"
 # 	}
 # ]
 
+# Fixtures
+# --------
+
+fixtures = [
+	{
+		"dt": "Number Card",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					"Open Tickets",
+					"Tickets Assigned Today",
+					"SLA Breached Tickets",
+					"Closed Tickets This Month",
+				],
+			]
+		],
+	},
+	{
+		"dt": "Dashboard Chart",
+		"filters": [["name", "in", ["Tickets by Status", "Closed Tickets This Month"]]],
+	},
+	{
+		"dt": "Dashboard",
+		"filters": [["name", "in", ["Technician Dashboard"]]],
+	},
+]
+
 # Includes in <head>
 # ------------------
 
