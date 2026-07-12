@@ -1,0 +1,56 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "Open",
+  "style": null,
+  "workflow_state_name": "Open"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "Assigned",
+  "style": null,
+  "workflow_state_name": "Assigned"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "In Progress",
+  "style": null,
+  "workflow_state_name": "In Progress"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "Resolved",
+  "style": null,
+  "workflow_state_name": "Resolved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "Closed",
+  "style": null,
+  "workflow_state_name": "Closed"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": null,
+  "modified": "2026-07-12 21:30:00.000000",
+  "name": "Cancelled",
+  "style": null,
+  "workflow_state_name": "Cancelled"
+ }
+]

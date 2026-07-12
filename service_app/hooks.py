@@ -48,6 +48,24 @@ fixtures = [
 		"dt": "Dashboard",
 		"filters": [["name", "in", ["Technician Dashboard"]]],
 	},
+	{
+		"dt": "Role",
+		"filters": [["name", "in", ["Customer Support", "Service Manager", "Technician"]]],
+	},
+	{
+		"dt": "Workflow State",
+		"filters": [
+			["name", "in", ["Open", "Assigned", "In Progress", "Resolved", "Closed", "Cancelled"]]
+		],
+	},
+	{
+		"dt": "Workflow Action Master",
+		"filters": [["name", "in", ["Assign", "Start Work", "Resolve", "Close", "Cancel"]]],
+	},
+	{
+		"dt": "Workflow",
+		"filters": [["name", "in", ["Service Ticket Workflow"]]],
+	},
 ]
 
 # Includes in <head>
@@ -153,6 +171,14 @@ fixtures = [
 # has_permission = {
 # 	"Event": "frappe.desk.doctype.event.event.has_permission",
 # }
+
+permission_query_conditions = {
+	"Service Ticket": "service_app.permissions.get_permission_query_conditions",
+}
+
+has_permission = {
+	"Service Ticket": "service_app.permissions.has_permission",
+}
 
 # DocType Class
 # ---------------
