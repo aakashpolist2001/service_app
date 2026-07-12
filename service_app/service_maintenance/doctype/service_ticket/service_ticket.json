@@ -13,7 +13,10 @@
   "priority",
   "status",
   "assigned_technician",
-  "sla_due_date"
+  "sla_due_date",
+  "response_time",
+  "resolution_time",
+  "sla_breached"
  ],
  "fields": [
   {
@@ -62,12 +65,32 @@
   {
    "fieldname": "sla_due_date",
    "fieldtype": "Datetime",
-   "label": "SLA Due Date"
+   "label": "SLA Due Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "response_time",
+   "fieldtype": "Duration",
+   "label": "Response Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "resolution_time",
+   "fieldtype": "Duration",
+   "label": "Resolution Time",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "sla_breached",
+   "fieldtype": "Check",
+   "label": "SLA Breached",
+   "read_only": 1
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-07-12 13:00:00.000000",
+ "modified": "2026-07-12 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Service Maintenance",
  "name": "Service Ticket",
