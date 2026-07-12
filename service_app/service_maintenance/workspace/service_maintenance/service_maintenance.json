@@ -1,0 +1,65 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"svcHeader001\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>📄 Documents</b></span>\",\"col\":12}},{\"id\":\"svcShortc001\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Ticket\",\"col\":3}},{\"id\":\"svcShortc002\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Visit\",\"col\":3}},{\"id\":\"svcShortc003\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Contract\",\"col\":3}},{\"id\":\"svcSpacer001\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svcHeader002\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>🛠 Operations</b></span>\",\"col\":12}},{\"id\":\"svcShortc004\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Technician Dashboard\",\"col\":3}},{\"id\":\"svcShortc005\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Technician Page\",\"col\":3}},{\"id\":\"svcSpacer002\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svcHeader003\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>📊 Reports</b></span>\",\"col\":12}},{\"id\":\"svcShortc006\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Technician Performance Report\",\"col\":3}},{\"id\":\"svcShortc007\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer Service Report\",\"col\":3}}]",
+ "creation": "2026-07-12 22:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "tool",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Service Maintenance",
+ "links": [],
+ "modified": "2026-07-12 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Service Maintenance",
+ "name": "Service Maintenance",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 99.0,
+ "shortcuts": [
+  {
+   "label": "Service Ticket",
+   "link_to": "Service Ticket",
+   "type": "DocType"
+  },
+  {
+   "label": "Service Visit",
+   "link_to": "Service Visit",
+   "type": "DocType"
+  },
+  {
+   "label": "Service Contract",
+   "link_to": "Service Contract",
+   "type": "DocType"
+  },
+  {
+   "label": "Technician Dashboard",
+   "link_to": "Technician Dashboard",
+   "type": "Dashboard"
+  },
+  {
+   "label": "Technician Page",
+   "link_to": "technician-page",
+   "type": "Page"
+  },
+  {
+   "label": "Technician Performance Report",
+   "link_to": "Technician Performance Report",
+   "type": "Report"
+  },
+  {
+   "label": "Customer Service Report",
+   "link_to": "Customer Service Report",
+   "type": "Report"
+  }
+ ],
+ "title": "Service Maintenance"
+}
